@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="oskar.ai – Die Plattform für Bildung und Künstliche Intelligenz. Austausch, Ressourcen und Gemeinschaft für Lehrende, Lernende und KI-Interessierte." />
+  <meta name="keywords" content="KI, Bildung, Künstliche Intelligenz, Lernen, Lehren, Community, Austausch, oskar.ai" />
+  <meta property="og:title" content="oskar.ai – Bildung & KI Plattform" />
+  <meta property="og:description" content="Die deutschsprachige Plattform für Bildung und Künstliche Intelligenz. Austausch, Ressourcen und Gemeinschaft." />
+  <meta property="og:type" content="website" />
+  <title>oskar.ai – Bildung &amp; KI Plattform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ====================================================
+     NAVIGATION
+===================================================== -->
+<nav class="navbar" aria-label="Hauptnavigation">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="oskar.ai Startseite">
+        <div class="logo-icon" aria-hidden="true">O</div>
+        oskar<span>.ai</span>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#features">Funktionen</a></li>
+        <li><a href="#about">Über uns</a></li>
+        <li><a href="#community">Community</a></li>
+        <li><a href="#resources">Ressourcen</a></li>
+        <li><a href="#newsletter">Newsletter</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Farbschema wechseln" title="Farbschema wechseln">🌙</button>
+        <a href="#newsletter" class="btn btn-primary" style="padding:.55rem 1.2rem;font-size:.88rem;">Mitmachen</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Navigationsmenü">
+  <a href="#features">Funktionen</a>
+  <a href="#about">Über uns</a>
+  <a href="#community">Community</a>
+  <a href="#resources">Ressourcen</a>
+  <a href="#newsletter">Newsletter</a>
+  <a href="#newsletter" class="btn btn-primary" style="text-align:center;margin-top:1rem;">Jetzt mitmachen</a>
+</div>
+
+<!-- ====================================================
+     HERO
+===================================================== -->
+<section id="hero" class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content fade-up">
+        <div class="hero-eyebrow">
+          <span class="dot" aria-hidden="true"></span>
+          <span>Die Plattform für Bildung &amp; KI</span>
+        </div>
+
+        <h1 class="hero-title">
+          Wo <span class="highlight">Bildung</span><br/>und
+          <span class="highlight">Künstliche&nbsp;Intelligenz</span><br/>
+          zusammenkommen
+        </h1>
+
+        <p class="hero-desc">
+          oskar.ai vernetzt Lehrende, Lernende und KI-Enthusiasten. Entdeckt gemeinsam,
+          wie KI das Lernen und Lehren verändert – mit Ressourcen, Diskussionen und einer
+          aktiven Gemeinschaft.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#community" class="btn btn-primary">Zur Community →</a>
+          <a href="#about" class="btn btn-outline">Mehr erfahren</a>
+        </div>
+
+        <div class="hero-stats" aria-label="Plattform-Statistiken">
+          <div class="stat-item">
+            <span class="stat-number" data-count="2400" data-suffix="+">0</span>
+            <span class="stat-label">Mitglieder</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="180" data-suffix="+">0</span>
+            <span class="stat-label">Ressourcen</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="340" data-suffix="+">0</span>
+            <span class="stat-label">Diskussionen</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Decorative floating cards -->
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-card-stack">
+          <!-- Main card -->
+          <div class="floating-card card-main">
+            <div class="card-icon blue">🤖</div>
+            <h3>KI-Lernpfad</h3>
+            <p>Grundlagen der Künstlichen Intelligenz für den Bildungsbereich</p>
+            <div class="progress-bar">
+              <div class="progress-label"><span>Fortschritt</span><span>72%</span></div>
+              <div class="progress-track">
+                <div class="progress-fill" data-width="72" style="width:0%"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Small card top-right -->
+          <div class="floating-card card-sm-1">
+            <div class="card-icon purple">💬</div>
+            <p>Neue Diskussion</p>
+            <span>ChatGPT im Unterricht</span>
+          </div>
+
+          <!-- Small card bottom-left -->
+          <div class="floating-card card-sm-2">
+            <div class="card-icon green">📚</div>
+            <p>Ressource</p>
+            <span>Prompt Engineering Guide</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================
+     FEATURES
+===================================================== -->
+<section id="features" class="bg-alt">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="tag">Was bietet oskar.ai?</span>
+      <h2>Alles für Bildung &amp; KI an einem Ort</h2>
+      <p>Von praxisnahen Ressourcen bis hin zu lebhaften Diskussionen – oskar.ai ist euer zentraler Anlaufpunkt.</p>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-card fade-up">
+        <div class="feature-icon">🧠</div>
+        <h3>KI-Wissen aufbauen</h3>
+        <p>Kuratierte Artikel, Tutorials und Lernpfade, die euch Schritt für Schritt in die Welt der Künstlichen Intelligenz einführen – praxisnah und verständlich.</p>
+      </div>
+      <div class="feature-card fade-up">
+        <div class="feature-icon">💬</div>
+        <h3>Austausch &amp; Community</h3>
+        <p>Diskutiert aktuelle Themen, teilt eigene Erfahrungen und vernetzt euch mit Gleichgesinnten aus dem Bildungsbereich. Gemeinsam lernt man mehr.</p>
+      </div>
+      <div class="feature-card fade-up">
+        <div class="feature-icon">🏫</div>
+        <h3>KI im Unterricht</h3>
+        <p>Konkrete Unterrichtsideen, Werkzeuge und Best Practices für den Einsatz von KI in Schule, Hochschule und Weiterbildung.</p>
+      </div>
+      <div class="feature-card fade-up">
+        <div class="feature-icon">📰</div>
+        <h3>News &amp; Trends</h3>
+        <p>Bleibt immer auf dem Laufenden: Die wichtigsten Entwicklungen rund um KI und Bildung, verständlich aufbereitet und regelmäßig aktualisiert.</p>
+      </div>
+      <div class="feature-card fade-up">
+        <div class="feature-icon">🔧</div>
+        <h3>Tools &amp; Ressourcen</h3>
+        <p>Eine wachsende Sammlung von KI-Tools, die speziell auf den Bildungseinsatz geprüft und bewertet wurden – kuratiert von unserer Community.</p>
+      </div>
+      <div class="feature-card fade-up">
+        <div class="feature-icon">🎓</div>
+        <h3>Veranstaltungen</h3>
+        <p>Webinare, Online-Workshops und lokale Treffen: Lernt von Expert*innen und tauscht euch direkt aus. Für Einsteiger*innen und Fortgeschrittene.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================
+     ABOUT
+===================================================== -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image fade-up" aria-hidden="true">
+        <div class="about-image-main">🌐</div>
+        <div class="about-badge">
+          <span class="badge-icon">🏆</span>
+          <div>
+            <strong>Offene Plattform</strong>
+            <span>Kostenlos &amp; für alle zugänglich</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-content fade-up">
+        <span class="tag">Über oskar.ai</span>
+        <h2>Eine Plattform, die Bildung neu denkt</h2>
+        <p>
+          oskar.ai ist eine offene Gemeinschaftsplattform, die Menschen aus dem Bildungsbereich
+          mit der Welt der Künstlichen Intelligenz verbindet. Ob Lehrkraft, Schüler*in, Hochschullehrende
+          oder Bildungsinteressierte – hier seid ihr willkommen.
+        </p>
+        <p>
+          Unser Ziel ist es, den kompetenten und reflektierten Umgang mit KI in allen Bildungskontexten
+          zu fördern. Wir glauben daran, dass KI ein Werkzeug sein kann, das Lernen bereichert –
+          wenn wir es gemeinsam verstehen und gestalten.
+        </p>
+
+        <ul class="value-list" aria-label="Unsere Werte">
+          <li>Offenheit &amp; Zugänglichkeit für alle</li>
+          <li>Kritische Auseinandersetzung mit KI</li>
+          <li>Praxisnahe, anwendbare Inhalte</li>
+          <li>Deutschsprachiger Schwerpunkt</li>
+          <li>Community-getriebene Inhalte</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================
+     COMMUNITY / EXCHANGE
+===================================================== -->
+<section id="community" class="bg-alt">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="tag">Community &amp; Austausch</span>
+      <h2>Gemeinsam lernen, gemeinsam wachsen</h2>
+      <p>oskar.ai lebt vom Austausch. Stellt Fragen, teilt Erkenntnisse und diskutiert die Zukunft der Bildung.</p>
+    </div>
+
+    <div class="community-layout">
+      <div class="community-intro fade-up">
+        <h2 style="font-size:1.5rem;">Euer Raum für Diskussionen</h2>
+        <p>
+          In unserer Community finden täglich Gespräche über den Einsatz von KI in
+          Bildungskontexten statt. Bringt eure Perspektive ein – jede Stimme zählt.
+        </p>
+        <a href="#newsletter" class="btn btn-primary">Community beitreten →</a>
+
+        <div class="community-stats" aria-label="Community-Statistiken">
+          <div class="community-stat">
+            <div class="number" data-count="2400" data-suffix="+">2.400+</div>
+            <div class="label">Aktive Mitglieder</div>
+          </div>
+          <div class="community-stat">
+            <div class="number" data-count="340" data-suffix="+">340+</div>
+            <div class="label">Diskussionen</div>
+          </div>
+          <div class="community-stat">
+            <div class="number" data-count="52" data-suffix="">52</div>
+            <div class="label">Länder vertreten</div>
+          </div>
+          <div class="community-stat">
+            <div class="number" data-count="180" data-suffix="+">180+</div>
+            <div class="label">Ressourcen geteilt</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="discussions-panel fade-up" aria-label="Aktuelle Diskussionen">
+        <div class="panel-header">
+          <h3>Aktuelle Diskussionen</h3>
+          <a href="#newsletter">Alle anzeigen →</a>
+        </div>
+
+        <div class="discussion-item">
+          <div class="discussion-avatar" style="background:#2563eb;" aria-hidden="true">MK</div>
+          <div class="discussion-body">
+            <div class="discussion-title">ChatGPT im Matheunterricht – Chancen und Grenzen</div>
+            <div class="discussion-meta">
+              <span>Maria K.</span>
+              <span>vor 2 Stunden</span>
+              <span>#Unterricht #Mathe</span>
+            </div>
+          </div>
+          <div class="discussion-right">
+            <div class="badge-new">Neu</div>
+            <div class="replies">24 Antworten</div>
+          </div>
+        </div>
+
+        <div class="discussion-item">
+          <div class="discussion-avatar" style="background:#7c3aed;" aria-hidden="true">TF</div>
+          <div class="discussion-body">
+            <div class="discussion-title">Welche KI-Tools nutzt ihr für Feedback zu Aufsätzen?</div>
+            <div class="discussion-meta">
+              <span>Thomas F.</span>
+              <span>vor 5 Stunden</span>
+              <span>#Feedback #Schreiben</span>
+            </div>
+          </div>
+          <div class="discussion-right">
+            <div class="replies">18 Antworten</div>
+          </div>
+        </div>
+
+        <div class="discussion-item">
+          <div class="discussion-avatar" style="background:#16a34a;" aria-hidden="true">SA</div>
+          <div class="discussion-body">
+            <div class="discussion-title">Ethik der KI: Was müssen Schüler*innen wissen?</div>
+            <div class="discussion-meta">
+              <span>Sophie A.</span>
+              <span>gestern</span>
+              <span>#Ethik #Medienkompetenz</span>
+            </div>
+          </div>
+          <div class="discussion-right">
+            <div class="badge-new">Neu</div>
+            <div class="replies">41 Antworten</div>
+          </div>
+        </div>
+
+        <div class="discussion-item">
+          <div class="discussion-avatar" style="background:#d97706;" aria-hidden="true">LM</div>
+          <div class="discussion-body">
+            <div class="discussion-title">Erfahrungen mit KI-Tutorsystemen in der Hochschule</div>
+            <div class="discussion-meta">
+              <span>Lukas M.</span>
+              <span>vor 2 Tagen</span>
+              <span>#Hochschule #Tutoring</span>
+            </div>
+          </div>
+          <div class="discussion-right">
+            <div class="replies">15 Antworten</div>
+          </div>
+        </div>
+
+        <div class="discussion-item">
+          <div class="discussion-avatar" style="background:#dc2626;" aria-hidden="true">JB</div>
+          <div class="discussion-body">
+            <div class="discussion-title">Prompt Engineering für Lehrkräfte – Einsteiger-Guide</div>
+            <div class="discussion-meta">
+              <span>Jana B.</span>
+              <span>vor 3 Tagen</span>
+              <span>#Prompts #Lehrende</span>
+            </div>
+          </div>
+          <div class="discussion-right">
+            <div class="replies">33 Antworten</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================
+     RESOURCES
+===================================================== -->
+<section id="resources">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="tag">Ressourcen &amp; Wissen</span>
+      <h2>Kuratierte Inhalte für Bildung &amp; KI</h2>
+      <p>Artikel, Videos, Kurse und Podcasts – alles sorgfältig ausgewählt und für den Bildungsbereich aufbereitet.</p>
+    </div>
+
+    <div class="resources-grid">
+      <article class="resource-card fade-up">
+        <div class="resource-thumb" style="background:linear-gradient(135deg,#dbeafe,#bfdbfe);">
+          📝
+          <span class="resource-type-tag type-artikel">Artikel</span>
+        </div>
+        <div class="resource-body">
+          <h3>KI-Grundlagen für Lehrkräfte – Ein Überblick</h3>
+          <p>Was ist Künstliche Intelligenz, wie funktioniert maschinelles Lernen und welche Konsequenzen hat das für die Schule?</p>
+        </div>
+        <div class="resource-footer">
+          <span>📖 10 Min. Lesezeit</span>
+          <span>⭐ 4.8/5</span>
+        </div>
+      </article>
+
+      <article class="resource-card fade-up">
+        <div class="resource-thumb" style="background:linear-gradient(135deg,#fee2e2,#fecaca);">
+          🎬
+          <span class="resource-type-tag type-video">Video</span>
+        </div>
+        <div class="resource-body">
+          <h3>ChatGPT sinnvoll im Unterricht einsetzen</h3>
+          <p>Praxisorientiertes Tutorial: Konkrete Beispiele, wie ihr Sprachmodelle didaktisch einbetten könnt.</p>
+        </div>
+        <div class="resource-footer">
+          <span>▶ 22 Min.</span>
+          <span>⭐ 4.9/5</span>
+        </div>
+      </article>
+
+      <article class="resource-card fade-up">
+        <div class="resource-thumb" style="background:linear-gradient(135deg,#ede9fe,#ddd6fe);">
+          🎓
+          <span class="resource-type-tag type-kurs">Kurs</span>
+        </div>
+        <div class="resource-body">
+          <h3>Prompt Engineering für Bildungsprofis</h3>
+          <p>Sechswöchiger Online-Kurs: Lernzielorientierte Prompts erstellen, KI-Outputs bewerten und in den Unterricht integrieren.</p>
+        </div>
+        <div class="resource-footer">
+          <span>🕐 6 Wochen</span>
+          <span>⭐ 4.7/5</span>
+        </div>
+      </article>
+
+      <article class="resource-card fade-up">
+        <div class="resource-thumb" style="background:linear-gradient(135deg,#fef9c3,#fef08a);">
+          🎙️
+          <span class="resource-type-tag type-podcast">Podcast</span>
+        </div>
+        <div class="resource-body">
+          <h3>KI &amp; Schule – Der oskar.ai-Podcast</h3>
+          <p>Interviews mit Lehrkräften, Forschenden und EdTech-Expert*innen über die Zukunft des Lernens mit KI.</p>
+        </div>
+        <div class="resource-footer">
+          <span>🎧 Ep. 1–24</span>
+          <span>⭐ 4.9/5</span>
+        </div>
+      </article>
+
+      <article class="resource-card fade-up">
+        <div class="resource-thumb" style="background:linear-gradient(135deg,#dcfce7,#bbf7d0);">
+          📊
+          <span class="resource-type-tag type-artikel">Artikel</span>
+        </div>
+        <div class="resource-body">
+          <h3>KI-Kompetenzrahmen für die Schule</h3>
+          <p>Welche KI-Kompetenzen brauchen Schüler*innen in Zukunft? Ein evidenzbasierter Orientierungsrahmen.</p>
+        </div>
+        <div class="resource-footer">
+          <span>📖 15 Min. Lesezeit</span>
+          <span>⭐ 4.6/5</span>
+        </div>
+      </article>
+
+      <article class="resource-card fade-up">
+        <div class="resource-thumb" style="background:linear-gradient(135deg,#fce7f3,#fbcfe8);">
+          🛠️
+          <span class="resource-type-tag type-kurs">Kurs</span>
+        </div>
+        <div class="resource-body">
+          <h3>KI-Tools im Überblick: Was taugt was?</h3>
+          <p>Systematische Übersicht und Bewertung der wichtigsten KI-Werkzeuge für Bildungskontexte – regelmäßig aktualisiert.</p>
+        </div>
+        <div class="resource-footer">
+          <span>🔄 Laufend aktualisiert</span>
+          <span>⭐ 4.8/5</span>
+        </div>
+      </article>
+    </div>
+
+    <div style="text-align:center;margin-top:2.5rem;" class="fade-up">
+      <a href="#newsletter" class="btn btn-outline">Alle Ressourcen entdecken →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================
+     NEWSLETTER
+===================================================== -->
+<section id="newsletter" class="newsletter-section">
+  <div class="container fade-up">
+    <span class="tag" style="background:rgba(255,255,255,.2);color:#fff;">Newsletter</span>
+    <h2>Immer auf dem neuesten Stand</h2>
+    <p>
+      Abonniert unseren Newsletter und erhaltet wöchentlich die besten Inhalte rund um
+      Bildung &amp; KI direkt in euer Postfach – kein Spam, jederzeit abbestellbar.
+    </p>
+
+    <form id="newsletterForm" class="newsletter-form" aria-label="Newsletter anmelden" novalidate>
+      <label for="emailInput" class="sr-only" style="position:absolute;width:1px;height:1px;clip:rect(0,0,0,0);overflow:hidden;">E-Mail-Adresse</label>
+      <input
+        id="emailInput"
+        type="email"
+        name="email"
+        placeholder="Eure E-Mail-Adresse"
+        required
+        autocomplete="email"
+        aria-required="true"
+      />
+      <button type="submit" class="btn-white">Anmelden</button>
+    </form>
+
+    <div id="newsletterSuccess" class="newsletter-success" role="alert" aria-live="polite">
+      <span>✅</span> Danke! Ihr erhaltet eine Bestätigung per E-Mail.
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================
+     FOOTER
+===================================================== -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo" aria-label="oskar.ai">
+          <div class="logo-icon" aria-hidden="true">O</div>
+          oskar<span>.ai</span>
+        </a>
+        <p>Die deutschsprachige Plattform für Bildung und Künstliche Intelligenz. Austausch, Ressourcen und Gemeinschaft für alle Bildungsinteressierten.</p>
+        <div class="social-links" aria-label="Social Media" style="margin-top:1.25rem;">
+          <a href="#" class="social-link" aria-label="Twitter / X">𝕏</a>
+          <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+          <a href="#" class="social-link" aria-label="Mastodon">🐘</a>
+          <a href="#" class="social-link" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Plattform</h4>
+        <ul class="footer-links">
+          <li><a href="#features">Funktionen</a></li>
+          <li><a href="#community">Community</a></li>
+          <li><a href="#resources">Ressourcen</a></li>
+          <li><a href="#newsletter">Newsletter</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Themen</h4>
+        <ul class="footer-links">
+          <li><a href="#resources">KI im Unterricht</a></li>
+          <li><a href="#resources">Prompt Engineering</a></li>
+          <li><a href="#resources">KI-Ethik</a></li>
+          <li><a href="#resources">EdTech Tools</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Rechtliches</h4>
+        <ul class="footer-links">
+          <li><a href="#">Impressum</a></li>
+          <li><a href="#">Datenschutz</a></li>
+          <li><a href="#">Nutzungsbedingungen</a></li>
+          <li><a href="#">Barrierefreiheit</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 oskar.ai – Alle Rechte vorbehalten.</p>
+      <p>Mit ❤️ für Bildung &amp; KI gebaut.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ====================================================
+     COOKIE BANNER
+===================================================== -->
+<div id="cookieBanner" class="cookie-banner" role="dialog" aria-label="Cookie-Einstellungen" aria-describedby="cookieText">
+  <div class="cookie-text" id="cookieText">
+    <strong>Cookies &amp; Datenschutz</strong>
+    <p>Wir nutzen Cookies, um eure Erfahrung zu verbessern. Ihr könnt der Nutzung zustimmen oder ablehnen.</p>
+  </div>
+  <div class="cookie-actions">
+    <button id="cookieAccept" class="cookie-btn cookie-btn-accept">Akzeptieren</button>
+    <button id="cookieDecline" class="cookie-btn cookie-btn-decline">Ablehnen</button>
+  </div>
+</div>
+
+<!-- Scroll to top -->
+<button class="scroll-top" id="scrollTop" aria-label="Nach oben scrollen">↑</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>
